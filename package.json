@@ -1,0 +1,29 @@
+{
+  "name": "mysql-mcp-server",
+  "version": "1.0.0",
+  "description": "A Model Context Protocol (MCP) server for MySQL database operations",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "mysql-mcp-server": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "mysql",
+    "database",
+    "model-context-protocol",
+    "ai",
+    "cursor",
+    "claude"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "mysql2": "^3.14.0",
+    "zod": "^3.24.4"
+  }
+}
